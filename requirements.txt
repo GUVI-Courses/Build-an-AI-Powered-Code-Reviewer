@@ -1,0 +1,6 @@
+pylint
+streamlit
+rich
+pydantic
+python-dotenv
+openai
